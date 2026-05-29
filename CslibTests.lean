@@ -12,4 +12,6 @@ public import CslibTests.ImportWithMathlib
 public import CslibTests.LTS
 public import CslibTests.LambdaCalculus
 public import CslibTests.MLL
+public import CslibTests.PartialMonoid
 public import CslibTests.Reduction
+public import CslibTests.Separation
